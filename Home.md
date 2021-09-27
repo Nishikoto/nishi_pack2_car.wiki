@@ -16,7 +16,7 @@
 > ### 3: Téléchargez le fichier _car_pack2_nishi.zip_ sur le lien _MEGA_
 > ### 4: Déplacer le fichier _core_imports2_ dans vos _ressources_ sur votre base
 > ### 5: N'oubliez pas d'ajouter le code ci-dessous pour start le fichier (Coller le code dans _server.cfg_ ou _resources.cfg_)
-> `start core_imports2`
+> ## `start core_imports2`
 ***
 ## **Preview ― 🖼️**
 
