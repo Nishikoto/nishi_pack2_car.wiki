@@ -7,7 +7,7 @@
 > ### 2: [Preview](https://github.com/Nishikoto/nishi_pack2_car/wiki/_new#preview--%EF%B8%8F)
 > ### 3: [Crédits](https://github.com/Nishikoto/nishi_pack2_car/wiki/_new#cr%C3%A9dits--)
 ***
-## Rejoindre [Flashlife](https://discord.gg/SAKktWDwKz) ― FreeAcces ― 20K start ― Wipe Récent ― Tenues, Voitures, Mappings Inédit
+## Rejoindre [NectonCity](https://github.com/Nishikoto/NectonCity/wiki/NectonCity---Pr%C3%A9sentation) ― FreeAcces ― 15K start ― Wipe Récent ― Tenues, Voitures, Mappings Inédit
 ***
 ## **Installation ― 🗂️**
 
